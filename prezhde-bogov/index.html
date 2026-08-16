@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Прежде богов — Один Творец и Его младшие в двенадцати традициях</title>
+<meta name="description" content="Сравнительный свод: как в двенадцати традициях называют Единого Творца-Абсолюта, как Он разворачивает Себя и кто у Него младшие — состав Плеромы.">
+<meta name="author" content="Александр Павлов">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%91%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Прежде богов">
+<meta property="og:description" content="Один Творец-Абсолют в двенадцати традициях и Его младшие — состав Плеромы: имена, механизмы порождения, бестелесность первых сознаний.">
+<meta property="og:url" content="https://sanpavlo-mahalingamputra.github.io/unconditional-love-manifest/prezhde-bogov/">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary">
+<style>html{-webkit-text-size-adjust:100%}body{margin:0}</style>
+</head>
+<body>
+<style>
+/* ============ ТОКЕНЫ — тёмная тема по умолчанию (предрассветный индиго) ============ */
+:root {
+  --ground:        #0E0F1A;
+  --panel:         #161829;
+  --panel-2:       #1B1D31;
+  --ink:           #E9E7F1;
+  --ink-dim:       #A8A4BC;
+  --ink-faint:     #726E8C;
+  --rule:          #272A45;
+  --rule-soft:     #1F2138;
+  --accent:        #B9985A;
+  --accent-soft:   #3A2F1B;
+  --cool:          #8E9BD1;
+  --cool-soft:     #23283F;
+  --jade:          #7FB2A6;
+  --jade-soft:     #1C2E2C;
+  --shadow:        0 1px 0 rgba(255,255,255,.03) inset;
+
+  --serif:  "Hoefler Text", "Athelas", "Baskerville", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans:   Optima, "Gill Sans Nova", "Gill Sans", Candara, "Trebuchet MS", "Segoe UI", sans-serif;
+  --orig:   "Hoefler Text", "Palatino", "Songti SC", "Hiragino Mincho ProN", "Arial Unicode MS", serif;
+
+  --measure: 66ch;
+  --wide: 1180px;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --ground:        #F2F2F7;
+    --panel:         #FFFFFF;
+    --panel-2:       #FAFAFD;
+    --ink:           #191726;
+    --ink-dim:       #55516A;
+    --ink-faint:     #857FA0;
+    --rule:          #DCDAE7;
+    --rule-soft:     #E7E5EE;
+    --accent:        #7E6220;
+    --accent-soft:   #F2EADA;
+    --cool:          #4B5893;
+    --cool-soft:     #E8EAF5;
+    --jade:          #2F6B60;
+    --jade-soft:     #E2EEEB;
+    --shadow:        0 1px 2px rgba(25,23,38,.05);
+  }
+}
+:root[data-theme="light"] {
+  --ground:        #F2F2F7;
+  --panel:         #FFFFFF;
+  --panel-2:       #FAFAFD;
+  --ink:           #191726;
+  --ink-dim:       #55516A;
+  --ink-faint:     #857FA0;
+  --rule:          #DCDAE7;
+  --rule-soft:     #E7E5EE;
+  --accent:        #7E6220;
+  --accent-soft:   #F2EADA;
+  --cool:          #4B5893;
+  --cool-soft:     #E8EAF5;
+  --jade:          #2F6B60;
+  --jade-soft:     #E2EEEB;
+  --shadow:        0 1px 2px rgba(25,23,38,.05);
+}
+
+/* ============ ОСНОВА ============ */
+* { box-sizing: border-box; }
+body {
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.68;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: var(--wide); margin: 0 auto; padding: 0 24px; }
+.prose { max-width: var(--measure); }
+
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; text-wrap: balance; margin: 0; }
+h2 { font-size: clamp(1.55rem, 3.2vw, 2.15rem); line-height: 1.2; }
+h3 { font-size: 1.22rem; line-height: 1.3; }
+p { margin: 0; }
+
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--cool); outline-offset: 3px; border-radius: 2px; }
+
+.label {
+  font-size: .705rem; text-transform: uppercase; letter-spacing: .15em;
+  color: var(--ink-faint); font-family: var(--sans);
+}
+.orig { font-family: var(--orig); }
+
+/* ============ НАВИГАЦИЯ ============ */
+nav.topbar {
+  position: sticky; top: 0; z-index: 40;
+  background: color-mix(in srgb, var(--ground) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--rule-soft);
+}
+nav.topbar .wrap {
+  display: flex; gap: 26px; align-items: center;
+  height: 50px; overflow-x: auto; scrollbar-width: none;
+}
+nav.topbar .wrap::-webkit-scrollbar { display: none; }
+nav.topbar a {
+  color: var(--ink-dim); text-decoration: none; white-space: nowrap;
+  font-size: .78rem; text-transform: uppercase; letter-spacing: .11em;
+}
+nav.topbar a:hover { color: var(--accent); }
+nav.topbar .mark { color: var(--accent); font-family: var(--serif); font-size: .95rem; letter-spacing: .04em; text-transform: none; }
+
+/* ============ ГЕРОЙ ============ */
+header.hero { padding: 0 0 clamp(48px, 8vw, 92px); }
+.scriptband {
+  position: relative; overflow: hidden;
+  height: clamp(150px, 24vw, 250px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 34%, #000 58%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 34%, #000 58%, transparent);
+}
+.scriptband .row {
+  display: flex; flex-wrap: wrap; gap: 0 1.1em; justify-content: center;
+  padding: 26px 20px 0;
+  font-family: var(--orig);
+  font-size: clamp(1.5rem, 3.9vw, 2.7rem);
+  line-height: 1.55; letter-spacing: .03em;
+  color: var(--ink); opacity: .14;
+  animation: breathe 26s ease-in-out infinite;
+}
+@keyframes breathe { 0%,100% { opacity: .10; } 50% { opacity: .19; } }
+@media (prefers-reduced-motion: reduce) { .scriptband .row { animation: none; opacity: .14; } }
+
+.hero-body { margin-top: clamp(6px, 2vw, 18px); }
+.hero-eyebrow { color: var(--accent); }
+h1 {
+  font-size: clamp(2.4rem, 6.6vw, 4.3rem);
+  line-height: 1.02; letter-spacing: -.015em;
+  margin: 14px 0 0;
+}
+h1 em { font-style: italic; color: var(--accent); }
+.thesis {
+  margin-top: 26px; padding-left: 20px;
+  border-left: 2px solid var(--accent);
+  max-width: 60ch;
+}
+.thesis .quote { font-family: var(--serif); font-size: 1.28rem; line-height: 1.5; font-style: italic; }
+.thesis .attr { margin-top: 10px; font-size: .82rem; color: var(--ink-faint); letter-spacing: .04em; }
+.lede { margin-top: 30px; color: var(--ink-dim); font-size: 1.05rem; max-width: var(--measure); }
+
+/* ============ СЕКЦИИ ============ */
+section { padding: clamp(46px, 7vw, 84px) 0; border-top: 1px solid var(--rule-soft); }
+.sec-head { display: flex; flex-direction: column; gap: 12px; margin-bottom: 34px; }
+.sec-head p { color: var(--ink-dim); max-width: var(--measure); }
+
+/* ============ КЛЮЧ ============ */
+.keygrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(268px, 1fr)); gap: 18px; }
+.keycard {
+  background: var(--panel); border: 1px solid var(--rule);
+  padding: 22px 22px 24px; box-shadow: var(--shadow);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.keycard .kname { font-family: var(--serif); font-size: 1.16rem; line-height: 1.25; }
+.keycard .kdesc { font-size: .92rem; color: var(--ink-dim); }
+.keycard .kwho { font-size: .82rem; color: var(--ink-faint); margin-top: 2px; }
+.keycard .ktop { display: flex; align-items: center; gap: 10px; }
+.tick { width: 26px; height: 2px; flex: none; }
+.tick.hier { background: var(--cool); }
+.tick.chin { background: var(--accent); }
+.tick.uzur { background: var(--jade); }
+
+/* ============ ЧИПЫ ============ */
+.chip {
+  display: inline-block; font-size: .715rem; letter-spacing: .05em;
+  padding: 3px 8px; border: 1px solid; white-space: nowrap; line-height: 1.4;
+}
+.chip.hier { color: var(--cool);   border-color: color-mix(in srgb, var(--cool) 42%, transparent);   background: var(--cool-soft); }
+.chip.chin { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 42%, transparent); background: var(--accent-soft); }
+.chip.uzur { color: var(--jade);   border-color: color-mix(in srgb, var(--jade) 42%, transparent);   background: var(--jade-soft); }
+
+/* ============ ТАБЛИЦА ============ */
+.tablewrap { overflow-x: auto; border: 1px solid var(--rule); background: var(--panel); }
+table { border-collapse: collapse; min-width: 1150px; width: 100%; font-variant-numeric: tabular-nums; }
+thead th {
+  text-align: left; vertical-align: bottom;
+  font-family: var(--sans); font-weight: 400;
+  font-size: .69rem; text-transform: uppercase; letter-spacing: .13em;
+  color: var(--ink-faint);
+  padding: 15px 14px; border-bottom: 1px solid var(--rule);
+  background: var(--panel-2); position: sticky; top: 0; z-index: 5;
+}
+tbody td { padding: 16px 14px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; font-size: .855rem; line-height: 1.55; color: var(--ink-dim); }
+tbody tr:last-child td { border-bottom: 0; }
+tbody tr:hover td { background: var(--panel-2); }
+th.trad, td.trad {
+  position: sticky; left: 0; z-index: 6;
+  background: var(--panel); border-right: 1px solid var(--rule);
+  min-width: 150px;
+}
+thead th.trad { z-index: 8; background: var(--panel-2); }
+tbody tr:hover td.trad { background: var(--panel-2); }
+td.trad .tname { font-family: var(--serif); font-size: 1rem; color: var(--ink); line-height: 1.25; display: block; }
+td.trad .tsub { font-size: .72rem; color: var(--ink-faint); display: block; margin-top: 4px; }
+td .nm { color: var(--ink); font-family: var(--orig); font-size: 1.02rem; display: block; }
+td .tr { display: block; margin-top: 3px; font-size: .8rem; color: var(--ink-dim); font-style: italic; }
+td.src { font-size: .78rem; color: var(--ink-faint); min-width: 132px; }
+.scrollhint { font-size: .74rem; color: var(--ink-faint); margin-top: 10px; letter-spacing: .04em; }
+
+/* ============ КАРТОЧКИ ============ */
+.groupband { display: flex; align-items: baseline; gap: 14px; margin: 46px 0 20px; flex-wrap: wrap; }
+.groupband:first-of-type { margin-top: 0; }
+.groupband .gnum { font-family: var(--serif); font-size: 1.5rem; color: var(--accent); }
+.groupband .gname { font-family: var(--serif); font-size: 1.42rem; }
+.groupband .gcount { font-size: .74rem; color: var(--ink-faint); letter-spacing: .1em; text-transform: uppercase; }
+.groupband .grule { flex: 1 1 90px; height: 1px; background: var(--rule); min-width: 40px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; }
+.card { background: var(--panel); border: 1px solid var(--rule); padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow); }
+.card .chead { display: flex; flex-direction: column; gap: 7px; }
+.card .ctrad { font-size: .73rem; text-transform: uppercase; letter-spacing: .14em; color: var(--ink-faint); }
+.card .cname { font-family: var(--orig); font-size: 1.75rem; line-height: 1.2; color: var(--ink); }
+.card .ctranslit { font-family: var(--serif); font-style: italic; font-size: 1rem; color: var(--accent); }
+.card dl { margin: 0; display: flex; flex-direction: column; gap: 13px; }
+.card dt { font-size: .68rem; text-transform: uppercase; letter-spacing: .13em; color: var(--ink-faint); margin-bottom: 3px; }
+.card dd { margin: 0; font-size: .9rem; color: var(--ink-dim); line-height: 1.6; }
+.card dd strong { color: var(--ink); font-weight: 400; }
+.card .cq {
+  border-left: 2px solid var(--rule); padding-left: 15px;
+  font-family: var(--serif); font-style: italic; font-size: .95rem; color: var(--ink); line-height: 1.55;
+}
+.card .cq cite { display: block; font-style: normal; font-family: var(--sans); font-size: .74rem; color: var(--ink-faint); margin-top: 8px; letter-spacing: .04em; }
+.card .cfoot { margin-top: auto; padding-top: 4px; }
+.warnline { font-size: .82rem; color: var(--accent); border-top: 1px dashed color-mix(in srgb, var(--accent) 40%, transparent); padding-top: 12px; line-height: 1.55; }
+
+/* ============ МЕХАНИЗМЫ ============ */
+/* ровно 6 карточек: 1 / 2 / 3 колонки — всегда полные ряды, без пустых ячеек */
+.mech { display: grid; grid-template-columns: 1fr; gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+@media (min-width: 680px)  { .mech { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .mech { grid-template-columns: repeat(3, 1fr); } }
+.mech > div { background: var(--panel); padding: 22px; display: flex; flex-direction: column; gap: 8px; }
+.mech .mname { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); }
+.mech .mtext { font-size: .88rem; color: var(--ink-dim); }
+.mech .mwho { font-size: .76rem; color: var(--ink-faint); letter-spacing: .03em; }
+
+/* ============ СПИСОК ОТРИЦАНИЙ ============ */
+.negs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px 30px; margin-top: 8px; }
+.neg { display: flex; flex-direction: column; gap: 4px; padding-bottom: 14px; border-bottom: 1px solid var(--rule-soft); }
+.neg .nphrase { font-family: var(--orig); font-size: 1.06rem; color: var(--ink); }
+.neg .nmeaning { font-size: .84rem; color: var(--ink-dim); font-style: italic; }
+.neg .nfrom { font-size: .72rem; color: var(--ink-faint); text-transform: uppercase; letter-spacing: .1em; }
+
+/* ============ ОГОВОРКИ ============ */
+.caveats { display: flex; flex-direction: column; gap: 0; border: 1px solid var(--rule); }
+.caveat { padding: 20px 22px; border-bottom: 1px solid var(--rule-soft); background: var(--panel); }
+.caveat:last-child { border-bottom: 0; }
+.caveat h4 { font-size: 1.02rem; margin-bottom: 7px; }
+.caveat p { font-size: .89rem; color: var(--ink-dim); max-width: var(--measure); }
+
+/* ============ ИСТОЧНИКИ ============ */
+.srclist { columns: 2; column-gap: 40px; font-size: .85rem; color: var(--ink-dim); }
+.srclist p { break-inside: avoid; margin-bottom: 11px; line-height: 1.55; }
+@media (max-width: 700px) { .srclist { columns: 1; } }
+
+footer { padding: 40px 0 70px; border-top: 1px solid var(--rule-soft); color: var(--ink-faint); font-size: .8rem; }
+</style>
+
+<nav class="topbar">
+  <div class="wrap">
+    <span class="mark">Прежде богов</span>
+    <a href="#kluch">Ключ</a>
+    <a href="#tablica">Сводная таблица</a>
+    <a href="#razbor">Разбор по традициям</a>
+    <a href="#mehanizmy">Как рождаются младшие</a>
+    <a href="#bestelesnost">Бестелесность</a>
+    <a href="#otricanie">Общий шов</a>
+    <a href="#ogovorki">Границы</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="scriptband" aria-hidden="true">
+    <div class="row">
+      <span>पुरुष</span><span>אַיִן</span><span>אֵין סוֹף</span><span>道</span><span>τὸ Ἕν</span><span>الذَّات</span>
+      <span>शून्यता</span><span>Βυθός</span><span>ੴ</span><span>Ahura Mazdā</span><span>天之御中主</span><span>Gotheit</span>
+      <span>無極</span><span>Ἄλφα Ὠμέγα</span><span>العَماء</span><span>ὑπερούσιος</span>
+    </div>
+  </div>
+
+  <div class="wrap hero-body">
+    <div class="label hero-eyebrow">Сравнительный свод · двенадцать традиций</div>
+    <h1>Прежде <em>богов</em></h1>
+
+    <div class="thesis">
+      <div class="quote">«Тогда не было ни сущего, ни не-сущего… Тьма была сокрыта тьмой вначале… Боги появились позже, чем этот мир. Так кто же знает, откуда он возник?»</div>
+      <div class="attr">Ригведа X.129, Насадия-сукта — гимн, старше почти всех текстов в этой таблице</div>
+    </div>
+
+    <p class="lede"><strong>Творец един.</strong> Он же — Абсолют, Первоисточник, Альфа и Омега: безымянный, бескачественный, бестелесный, ни на что не похожий. А «боги», которых в традициях много, — это <strong>не соперники Ему и не равные</strong>, а Его младшие: первые бестелесные сознания, произошедшие из Него и служащие Его замыслу, — состав Плеромы. Свод показывает, как одного и того же Единого называют в двенадцати традициях, как Он разворачивает Себя в младших и по каким именам эти младшие там ходят.</p>
+  </div>
+</header>
+
+<section id="kluch">
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Ключ к чтению</div>
+      <h2>Один Творец — и три способа описать Его младших</h2>
+      <p>Традиции не расходятся в том, что Начало одно. Расходятся они в том, <strong>как устроен состав под Ним</strong> — и здесь возможностей ровно три. По ним же ниже сгруппированы карточки.</p>
+    </div>
+
+    <div class="keygrid">
+      <div class="keycard">
+        <div class="ktop"><span class="tick hier"></span><span class="label">Тип I</span></div>
+        <div class="kname">Единый разворачивает Себя в ступени</div>
+        <div class="kdesc">Младшие — не отдельные существа рядом с Творцом, а Его собственные истечения: эоны, сфирот, ступени ума и души, поколения ками. Плерома как иерархия сотрудников, каждый со своим участком.</div>
+        <div class="kwho">Веданта · Неоплатонизм · Каббала · Синто · Зороастризм</div>
+      </div>
+      <div class="keycard">
+        <div class="ktop"><span class="tick chin"></span><span class="label">Тип II</span></div>
+        <div class="kname">Единый и служебные чины</div>
+        <div class="kdesc">Младшие есть, и их много, но традиция принципиально отказывается называть их богами: это ангелы, чины, вестники. Чтобы никто не спутал сотрудника с Начальником — вводится строгий запрет на слово «бог» во множественном числе.</div>
+        <div class="kwho">Христианство · Ислам · Сикхизм</div>
+      </div>
+      <div class="keycard">
+        <div class="ktop"><span class="tick uzur"></span><span class="label">Тип III</span></div>
+        <div class="kname">Младший, принявший себя за Единого</div>
+        <div class="kdesc">Традиция описывает конкретный сбой: сотрудник, возникший раньше прочих и не помнящий своего Источника, объявляет себя Творцом. Не злодей — забывший. Разбор этой ошибки и есть содержание учения.</div>
+        <div class="kwho">Гностицизм · Буддизм · Даосизм · Джайнизм</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tablica">
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Сводная таблица</div>
+      <h2>Двенадцать имён Одного — и Его младшие</h2>
+      <p>Имя дано в оригинальном письме и русской транскрипцией. Столбец «Младшие» показывает, кого именно традиция помещает под Единым. Полные цитаты — в разборе ниже.</p>
+    </div>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr>
+            <th class="trad">Традиция</th>
+            <th>Имя Единого Творца</th>
+            <th>Буквальный перевод</th>
+            <th>Ключевые атрибуты</th>
+            <th>Как разворачивает Себя</th>
+            <th>Младшие сознания</th>
+            <th>Тип состава</th>
+            <th>Метод постижения</th>
+            <th class="src">Источник</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="trad"><span class="tname">Индуизм</span><span class="tsub">веданта, ведическая линия</span></td>
+            <td><span class="nm">पुरुष · परब्रह्मन्</span><span class="tr">Пуруша · Парабрахман · Ниргуна Брахман</span></td>
+            <td>«Человек-Дух»; «То, что за пределами»; «Единый, лишённый качеств»</td>
+            <td>Бескачественный, бестелесный, неописуемый; на четверть стал миром, на три четверти остался вне его</td>
+            <td>Приносит Себя в жертву и разделяет: из Его частей встают миры, светила и сами божества</td>
+            <td>Брахма, Вишну, Шива (тримурти); 33 дэва; локапалы — хранители сторон света</td>
+            <td><span class="chip hier">ступени</span></td>
+            <td>Джняна-йога, «нети-нети», нирвикальпа-самадхи</td>
+            <td class="src">РВ 10.90 · РВ 10.129 · Мандукья 7 · Брихадараньяка 2.3.6</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Неоплатонизм</span><span class="tsub">Плотин и его линия</span></td>
+            <td><span class="nm">τὸ Ἕν</span><span class="tr">то Хен</span></td>
+            <td>«Единое»</td>
+            <td>«По ту сторону сущности»; о Нём нельзя сказать даже «есть», ибо всякое имя уже вносит двойственность</td>
+            <td>Изливается по природе, не убывая: Единое → Ум → Душа → космос</td>
+            <td>Умопостигаемые боги, Демиург, души светил, демоны — все на ступенях Ума и Души</td>
+            <td><span class="chip hier">ступени</span></td>
+            <td>Эпистрофэ — обращение и возврат; энозис — единение</td>
+            <td class="src">Плотин, «Эннеады» V.1, VI.9 · Платон, «Государство» 509b</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Иудаизм</span><span class="tsub">каббала</span></td>
+            <td><span class="nm">אֵין סוֹף · אַיִן</span><span class="tr">Эйн Соф · Айн</span></td>
+            <td>«Без конца», «Бес-предельное»; Айн — «Ничто»</td>
+            <td>Без имени, без атрибутов, без даже воли; о Нём нельзя сказать и того, что Он «есть»</td>
+            <td>Цимцум: стягивает Себя, освобождая место, и посылает туда луч, разворачивающийся в десять сфирот</td>
+            <td>Десять сфирот; ангельские чины; Метатрон — «Малый YHVH», старший из служащих</td>
+            <td><span class="chip hier">ступени</span></td>
+            <td>Двекут (прилепление), битуль ха-йеш, созерцание сфирот</td>
+            <td class="src">Зоар · «Эц Хаим» Х. Виталя · Талмуд, Хагига 15а</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Синто</span><span class="tsub">Кодзики, школа Хирата</span></td>
+            <td><span class="nm">天之御中主神</span><span class="tr">Амэ-но Минака-нуси-но ками</span></td>
+            <td>«Божество-Владыка Священного Центра Небес»</td>
+            <td>Хитори-гами — «одинокое божество», без пары и без пола; появившись, сокрыл себя, то есть стал невоспринимаем</td>
+            <td>Из Центра разворачиваются поколения ками, каждое следующее плотнее предыдущего</td>
+            <td>Такамимусухи и Камимусухи; далее яоёродзу-но ками — «восемь мириад»; Идзанаги, Аматэрасу</td>
+            <td><span class="chip hier">ступени</span></td>
+            <td>Мисоги — очищение; в школе Хирата Ацутанэ — прямое почитание Минака-нуси как верховного</td>
+            <td class="src">Кодзики, свиток I, 712 г. · Нихон сёки (иной порядок)</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Зороастризм</span><span class="tsub">основное течение</span></td>
+            <td><span class="nm">Ahura Mazdā</span><span class="tr">Ахура Мазда · Ормазд</span></td>
+            <td>«Господь Мудрость»</td>
+            <td>Несотворённый, всеведущий, вне вещества; познаётся через Свои же благие свойства</td>
+            <td>Мыслью порождает шесть Бессмертных Святых — Свои собственные качества, ставшие лицами</td>
+            <td>Амеша Спента — шесть Бессмертных Святых; язаты — «достойные почитания»</td>
+            <td><span class="chip hier">ступени</span></td>
+            <td>Аша: благая мысль, благое слово, благое дело</td>
+            <td class="src">Ясна 44 · Гаты · (зурванитская ветвь — см. карточку)</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Христианство</span><span class="tsub">апофатическая линия</span></td>
+            <td><span class="nm">Gotheit · ὑπερούσιος</span><span class="tr">Готхайт · Деитас · гиперусиос теархия</span></td>
+            <td>«Божественность»; «сверх-сущностное Богоначалие»</td>
+            <td>Выше бытия; познаётся только отрицанием; Альфа и Омега, Первый и Последний</td>
+            <td>Словом: «В начале было Слово». Из Него — девять чинов, нисходящих ступенями</td>
+            <td>Девять ангельских чинов Дионисия: серафимы, херувимы, престолы, господства, силы, власти, начала, архангелы, ангелы</td>
+            <td><span class="chip chin">чины</span></td>
+            <td>Via negativa, исихазм и умное делание, отрешённость и «прорыв»</td>
+            <td class="src">Откр. 1:8 · Дионисий, «О небесной иерархии» · Экхарт · Палама</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Ислам</span><span class="tsub">суфийская метафизика</span></td>
+            <td><span class="nm">الذَّات · الحَقّ · العَماء</span><span class="tr">аз-Зат · аль-Хакк · аль-Ама</span></td>
+            <td>«Сущность»; «Истина-Реальность»; «Непроглядное облако»</td>
+            <td>«Нет ничего подобного Ему»; не рождал и не рождён; единственность прежде множественности Имён</td>
+            <td>Самопроявление (таджалли) через девяносто девять Имён; в суфийском предании — «желание быть узнанным»</td>
+            <td>Малаика — ангелы из света: Джибриль, Микаиль, Исрафиль; джинны из огня. Богами не называются никогда</td>
+            <td><span class="chip chin">чины</span></td>
+            <td>Зикр; фана фи-Ллах (исчезновение) с последующим бака (пребывание)</td>
+            <td class="src">Коран 112 · 42:11 · 35:1 · Тирмизи 3109 · Ибн Араби</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Сикхизм</span><span class="tsub">Гуру Грантх Сахиб</span></td>
+            <td><span class="nm">ੴ · ਨਿਰਗੁਣ</span><span class="tr">Ик Онкар · ниргун</span></td>
+            <td>«Единая звучащая Реальность»; «бескачественный»</td>
+            <td>Вне времени, нерождённый, самосущий, без страха и без вражды</td>
+            <td>Хукам — единый указ-воля, развернувший миры из состояния сунн-самадхи</td>
+            <td>Брахма, Вишну, Шива названы прямо: Его создания, подвластные времени и смерти, — не боги</td>
+            <td><span class="chip chin">чины</span></td>
+            <td>Наам-симран — памятование Имени; шабад-сурат-йога</td>
+            <td class="src">Мул Мантар, ГГС с. 1 · Джапджи Сахиб · Маару Солахе</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Гностицизм</span><span class="tsub">валентиниане, сифиане</span></td>
+            <td><span class="nm">Βυθός · Μονάς</span><span class="tr">Битос · Монас · «Незримый Дух»</span></td>
+            <td>«Глубина, Бездна»; «Единица»</td>
+            <td>Неименуем, неизмерим; «не подобает думать о Нём как о боге — Он больше, чем бог, ибо нет ничего выше Него»</td>
+            <td>Эманация парами-сизигиями, образующими Плерому — Полноту из тридцати эонов</td>
+            <td>Эоны Плеромы; ниже — Иалдабаоф и семь архонтов, забывшие Источник</td>
+            <td><span class="chip uzur">узурпация</span></td>
+            <td>Гнозис — не вера и не дела, а узнавание своей искры</td>
+            <td class="src">Апокриф Иоанна, NHC II,1 · Ириней, «Против ересей» I.1</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Буддизм</span><span class="tsub">махаяна, ваджраяна</span></td>
+            <td><span class="nm">शून्यता · धर्मकाय</span><span class="tr">Шуньята · Дхармакая · Самантабхадра</span></td>
+            <td>«Пустотность»; «Тело Закона»; «Всеблагой» — изначальный Будда</td>
+            <td>Не сущее и не не-сущее; бестелесное, безначальное, вне имени и формы</td>
+            <td>Из Дхармакаи — тело блаженства (самбхогакая), из него — являемые тела (нирманакая)</td>
+            <td>Дэвы всех небес; Шакра; Брахма — тот самый, кто счёл себя творцом остальных</td>
+            <td><span class="chip uzur">узурпация</span></td>
+            <td>Шаматха-випашьяна, праджня; в дзогчен — прямое узнавание ригпа</td>
+            <td class="src">Удана 8.3 · ДН 1 · МН 49 · Ланкаватара</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Даосизм</span><span class="tsub">Лао-цзы, Чжуан-цзы</span></td>
+            <td><span class="nm">道 · 無極</span><span class="tr">Дао · Уцзи</span></td>
+            <td>«Путь»; «Беспредельное»</td>
+            <td>Безымянно: выразимое словом Дао не есть постоянное Дао; «в хаосе завершённое, прежде Неба и Земли рождённое»</td>
+            <td>Дао рождает Одно, Одно — Два, Два — Три, Три — мириады вещей</td>
+            <td>Ди — Небесный Владыка, позже Нефритовый Император; сонм бессмертных-сяней. Дао прямо названо предшествующим Владыке</td>
+            <td><span class="chip uzur">узурпация</span></td>
+            <td>У-вэй; цзо-ван — «сидение в забвении»; синь-чжай — «пост сердца»</td>
+            <td class="src">Дао дэ цзин 1, 4, 25, 42 · Чжуан-цзы</td>
+          </tr>
+          <tr>
+            <td class="trad"><span class="tname">Джайнизм</span><span class="tsub">Умасвати, Джинасена</span></td>
+            <td><span class="nm">सिद्ध · परमात्मन्</span><span class="tr">Сиддха · Параматман</span></td>
+            <td>«Достигший, совершенный»; «Высшая Душа»</td>
+            <td>Бесконечные знание, восприятие, блаженство и сила; полностью бестелесен</td>
+            <td>Не разворачивает: вселенная безначальна, творения не постулируется вовсе</td>
+            <td>Дэвы существуют и многочисленны — но сами в круге перерождений и ничего не создают</td>
+            <td><span class="chip uzur">узурпация</span></td>
+            <td>Три драгоценности: верное воззрение, знание, поведение; аскеза до кевала-джняны</td>
+            <td class="src">«Таттвартха-сутра» · Джинасена, «Махапурана» 4.16–31</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="scrollhint">Таблица прокручивается вбок — столбец «Традиция» остаётся на месте.</p>
+  </div>
+</section>
+
+<section id="razbor">
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Разбор по традициям</div>
+      <h2>Двенадцать карточек, сгруппированных по устройству состава</h2>
+      <p>Порядок внутри групп не иерархический: традиции не выстраиваются в лестницу. Группировка отражает единственное, что здесь действительно различается, — как описан состав под Единым.</p>
+    </div>
+
+    <!-- ===== ГРУППА I ===== -->
+    <div class="groupband">
+      <span class="gnum">I</span>
+      <span class="gname">Единый разворачивает Себя в ступени</span>
+      <span class="gcount">пять традиций</span>
+      <span class="grule"></span>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Индуизм · веданта</div>
+          <div class="cname">पुरुष</div>
+          <div class="ctranslit">Пуруша · Парабрахман</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Пуруша-сукта описывает то, чего нет больше нигде: <strong>жертвой служит сам Пуруша</strong>, и приносится она Им же. Из Его тела встают светила, стороны света, сословия — и божества. Творение не сделано из постороннего вещества: оно сделано <strong>из Него</strong>, и потому всё в мире Ему единосущно.</dd></div>
+          <div><dt>Кто младшие</dt><dd>Брахма, Вишну и Шива — не соперники Единому, а функции: разворачивание, удержание, свёртывание. Тридцать три дэва, локапалы сторон света — распределённые участки одной работы. Веданта закрепляет это различением: <strong>сагуна</strong> — Единый с качествами, доступный обращению, и <strong>ниргуна</strong> — Он же вне всяких качеств.</dd></div>
+        </dl>
+        <div class="cq">«Боги появились позже, чем этот мир. Так кто же знает, откуда он возник?»<cite>Ригведа X.129.6, Насадия-сукта</cite></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Неоплатонизм</div>
+          <div class="cname">τὸ Ἕν</div>
+          <div class="ctranslit">то Хен · Единое</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Ничего не решает и ни к чему не стремится. Эманация — это <strong>переполнение</strong>: Единое изливается, не убывая, как источник не беднеет от реки. Из Него Ум, из Ума Душа, из Души — космос. Каждая ступень слабее предыдущей уже тем, что она следующая.</dd></div>
+          <div><dt>Кто младшие</dt><dd>Умопостигаемые боги, души светил, демоны — все они внутри Ума и Души, то есть <strong>внутри второй и третьей ступени</strong>. Демиург платоновского «Тимея» лепит космос по вечным образцам, но образцов этих не создавал: он исполнитель, а не Начало.</dd></div>
+        </dl>
+        <div class="cq">«Бегство единственного к Единственному».<cite>Плотин, «Эннеады» VI.9 — заключительные слова</cite></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Иудаизм · каббала</div>
+          <div class="cname">אֵין סוֹף</div>
+          <div class="ctranslit">Эйн Соф · Без конца</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd><strong>Цимцум</strong> — единственный в своде механизм, работающий на убыль. Чтобы возникло иное, Бесконечное <strong>стягивается</strong>, освобождая место, и лишь потом посылает туда тонкий луч. Творение — не выдох, а вдох: самоограничение ради того, чтобы другому было где быть.</dd></div>
+          <div><dt>Кто младшие</dt><dd>Десять сфирот — Его собственные меры, не отдельные лица. Ниже — ангельские чины. И среди них <strong>Метатрон</strong>, «Малый YHVH»: старший из служащих, преображённый Енох, наделённый таким сиянием, что его легко перепутать с Начальником. Талмуд рассказывает, как Элиша бен Авуя именно так и ошибся, приняв его за «вторую власть на небесах», — и приводит это <strong>как предостережение</strong>: даже высший сотрудник остаётся сотрудником.</dd></div>
+        </dl>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Синто</div>
+          <div class="cname">天之御中主神</div>
+          <div class="ctranslit">Амэ-но Минака-нуси-но ками</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Из хаоса разделяются Небо и Земля, и в Такамагахара является Владыка Центра, а следом Такамимусухи и Камимусухи — три ками творения. Явившись, они <strong>«сокрыли свои тела»</strong>: перестали быть воспринимаемы. Дальше идут поколения ками, и каждое следующее плотнее предыдущего.</dd></div>
+          <div><dt>Кто младшие</dt><dd><strong>Яоёродзу-но ками</strong> — «восемь мириад божеств», населяющих реки, горы, ремёсла и роды. Идзанаги и Идзанами лепят острова. <strong>Аматэрасу</strong>, главное божество культа, рождается ещё позже — из омовения Идзанаги. Владыка Центра ни в одном последующем сюжете не действует: Он остаётся принципом, а работают младшие.</dd></div>
+        </dl>
+        <div class="cq">«Имя божества, явившегося первым в Равнине Высокого Неба, — Амэ-но Минака-нуси-но ками… Эти три божества явились каждое само по себе и сокрыли свои тела».<cite>Кодзики, свиток I, 712 г.</cite></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Зороастризм</div>
+          <div class="cname">Ahura Mazdā</div>
+          <div class="ctranslit">Ахура Мазда · Господь Мудрость</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Порождает мыслью <strong>шесть Бессмертных Святых</strong> — и это самый прозрачный случай во всём своде: Амеша Спента суть <strong>Его собственные качества, ставшие лицами</strong>. Благая Мысль, Лучшая Праведность, Желанная Власть, Святое Благочестие, Целостность, Бессмертие. Сотрудники здесь буквально сотканы из свойств Начальника.</dd></div>
+          <div><dt>Кто младшие</dt><dd>Амеша Спента и ниже — язаты, «достойные почитания». Отдельная ветвь, <strong>зурванизм</strong>, надстраивала над Ормаздом ещё Зурвана, Бесконечное Время, делая Ормазда сыном; но собственных зурванитских текстов не сохранилось, а основное течение считает несотворённым и первым самого Ахура Мазду.</dd></div>
+        </dl>
+        <div class="cfoot"><div class="warnline">Зурванитский миф известен только от оппонентов — армянского епископа Езника Кохбаци, писавшего опровержение ересей в 441–449 гг. Опираться на него как на самостоятельное учение нельзя.</div></div>
+      </article>
+    </div>
+
+    <!-- ===== ГРУППА II ===== -->
+    <div class="groupband">
+      <span class="gnum">II</span>
+      <span class="gname">Единый и служебные чины</span>
+      <span class="gcount">три традиции</span>
+      <span class="grule"></span>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Христианство · апофатика</div>
+          <div class="cname">Gotheit</div>
+          <div class="ctranslit">Готхайт · Деитас · Альфа и Омега</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Через Слово: «В начале было Слово». Апофатическая линия добавляет глубину: Дионисий говорит о «сверхсущностном Богоначалии», к которому восходят, отбрасывая все имена, и восхождение кончается не светом, а <strong>Божественным Мраком</strong>. Экхарт различает <strong>Gott</strong> — Бога, обращённого к творению, и <strong>Gottheit</strong> — Его собственную безосновную глубину.</dd></div>
+          <div><dt>Кто младшие</dt><dd>Тот же Дионисий расписал состав подробнее всех: <strong>девять чинов в трёх триадах</strong> — серафимы, херувимы, престолы; господства, силы, власти; начала, архангелы, ангелы. Каждая триада принимает свет от высшей и передаёт низшей. Богами их не называют никогда — только служителями и вестниками.</dd></div>
+        </dl>
+        <div class="cq">«Я есмь Альфа и Омега, начало и конец, — говорит Господь, Который есть и был и грядёт».<cite>Откровение 1:8</cite></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Ислам · суфизм</div>
+          <div class="cname">الذَّات</div>
+          <div class="ctranslit">аз-Зат · Сущность; аль-Ама · Облако</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Словом «будь» — и по суфийскому чтению это <strong>таджалли</strong>, самопроявление Сущности через девяносто девять Имён. Ибн Араби строит на этом «единство бытия»: всё сущее — зеркала, в которых Реальность видит Себя. Различается <strong>ахадийя</strong>, чистая единственность, и <strong>вахидийя</strong> — единство, уже развернувшееся в множество Имён.</dd></div>
+          <div><dt>Кто младшие</dt><dd><strong>Малаика</strong> — ангелы, сотворённые из света, обладатели двух, трёх и четырёх крыл: Джибриль, Микаиль, Исрафиль. Отдельно джинны, сотворённые из огня. Ислам держит здесь самую жёсткую дисциплину во всём своде: назвать младшего богом — <em>ширк</em>, и это <strong>единственный непрощаемый грех</strong>. Именно поэтому традиция звучит «строже» прочих: она защищает ровно ту границу, о которой весь этот свод.</dd></div>
+        </dl>
+        <div class="cq">«Нет ничего подобного Ему».<cite>Коран 42:11</cite></div>
+        <div class="cfoot"><div class="warnline">Хадис кудси «Я был скрытым сокровищем и пожелал быть узнанным, потому и сотворил творение» — <strong>без иснада</strong>; ас-Суюти и Али аль-Кари относили его к выдуманным, хотя вся суфийская метафизика опирается на него. Хадис об аль-Ама (Тирмизи 3109) существует, но оценки расходятся: хасан у Тирмизи, аз-Захаби и Ибн Таймии, даиф у аль-Албани.</div></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Сикхизм</div>
+          <div class="cname">ੴ</div>
+          <div class="ctranslit">Ик Онкар · Единый Звук-Реальность</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>До творения — неисчислимые эпохи полной тьмы, в которых Он пребывал в <strong>сунн-самадхи</strong>, абсолютном трансе. Затем одним <strong>хукамом</strong>, единым указом-волей, развернул миры. Различаются <strong>ниргун</strong>, непроявленный аспект, и <strong>саргун</strong>, проявленный, — но это Один и Тот же.</dd></div>
+          <div><dt>Кто младшие</dt><dd>Здесь традиция высказывается прямее всех: <strong>Брахма, Вишну и Шива названы Его созданиями</strong>, подвластными времени и смерти, — и потому поклонения им нет. Не отрицание их существования, а понижение статуса: сотрудники, а не Начальство.</dd></div>
+        </dl>
+        <div class="cq">«Единый. Истина — имя Его. Творящее Существо. Без страха. Без вражды. Вне времени. Нерождённый. Самосущий».<cite>Мул Мантар, Гуру Грантх Сахиб, с. 1</cite></div>
+      </article>
+    </div>
+
+    <!-- ===== ГРУППА III ===== -->
+    <div class="groupband">
+      <span class="gnum">III</span>
+      <span class="gname">Младший, принявший себя за Единого</span>
+      <span class="gcount">четыре традиции</span>
+      <span class="grule"></span>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Гностицизм</div>
+          <div class="cname">Βυθός</div>
+          <div class="ctranslit">Битос · Бездна</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Бездна вместе с Молчанием порождает эоны попарно, и они составляют <strong>Плерому — Полноту</strong>, тридцать сознаний, каждое со своим служением. Это самое подробное описание состава младших во всей мировой литературе.</dd></div>
+          <div><dt>В чём сбой</dt><dd>Эон София действует в одиночку, вне пары, и её порыв выбрасывает наружу существо, не видевшее Плеромы. Это <strong>Иалдабаоф</strong>. Он лепит материальный мир и объявляет: «Я бог, и нет иного кроме меня», — <strong>не солгав, а просто не имея понятия о том, что выше</strong>. Гностический текст называет его не злодеем, а незрячим: имя одного из архонтов, Самаэль, толкуется как «слепой бог».</dd></div>
+        </dl>
+        <div class="cq">«О Нём не подобает думать как о боге или чём-то подобном. Ибо Он больше, чем бог, — ведь нет ничего над Ним».<cite>Апокриф Иоанна, Наг-Хаммади, NHC II,1</cite></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Буддизм</div>
+          <div class="cname">शून्यता</div>
+          <div class="ctranslit">Шуньята · Дхармакая · Самантабхадра</div>
+        </div>
+        <dl>
+          <div><dt>Как описан Единый</dt><dd>Только отрицаниями — и это апофатика в чистейшем виде: <strong>нерождённое, невозникшее, несотворённое, несоставное</strong>. Ваджраяна даёт Ему и лицо: <strong>Самантабхадра</strong>, Всеблагой, изначальный Будда, изображаемый нагим и без украшений — знак того, что у Него нет ни одного добавленного свойства.</dd></div>
+          <div><dt>В чём сбой</dt><dd>Буддизм не обходит вопрос молчанием, а <strong>разбирает его в лицах</strong>. Брахма возникает первым в новом мировом цикле; за ним, по своим причинам, появляются остальные — и он заключает, что создал их сам. Сутты называют это не злом, а <strong>забывчивостью существа, не помнящего своего прошлого</strong>. Ровно та же диагностика, что у гностиков, только без вражды.</dd></div>
+        </dl>
+        <div class="cq">«Есть, монахи, нерождённое, невозникшее, несотворённое, несоставное. Если бы его не было, — не было бы видно и выхода из рождённого, возникшего, сотворённого, составного».<cite>Удана 8.3</cite></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Даосизм</div>
+          <div class="cname">道</div>
+          <div class="ctranslit">Дао · Путь; 無極 Уцзи · Беспредельное</div>
+        </div>
+        <dl>
+          <div><dt>Как разворачивает Себя</dt><dd>Порождает без замысла и усилия — <strong>цзыжань</strong>, само-собой: «Дао рождает Одно, Одно рождает Два, Два рождает Три, Три рождает мириады вещей». Беспредельное разворачивается в Великий Предел, а тот — в инь и ян.</dd></div>
+          <div><dt>В чём сбой</dt><dd>Здесь <strong>единственная во всём своде прямая текстовая поправка</strong> в адрес небесного начальства. Ди — верховное божество древнекитайского культа, тот, кому приносили государственные жертвы. И Лао-цзы спокойно ставит Дао раньше него: 象帝之先 — «кажется предшествующим Владыке». Позднейший Нефритовый Император и весь сонм бессмертных встают на своё место — ниже Пути.</dd></div>
+        </dl>
+        <div class="cq">«Есть нечто, в хаосе завершённое, прежде Неба и Земли рождённое… Я не знаю его имени; обозначая знаком, называю Дао».<cite>Дао дэ цзин, 25</cite></div>
+      </article>
+
+      <article class="card">
+        <div class="chead">
+          <div class="ctrad">Джайнизм</div>
+          <div class="cname">सिद्ध</div>
+          <div class="ctranslit">Сиддха · Параматман</div>
+        </div>
+        <dl>
+          <div><dt>Как описан Абсолют</dt><dd>Как <strong>состояние</strong>, а не как источник: освобождённая душа, сбросившая карму и обретшая бесконечные знание, восприятие, блаженство и силу. Полностью бестелесная. Творения джайнизм не постулирует: вселенная безначальна и движется сама по встречным полуциклам.</dd></div>
+          <div><dt>В чём сбой</dt><dd>Джинасена разбирает притязание бога-творца по пунктам: <strong>если бог создал мир — где он был до творения, из чего лепил и зачем</strong>. Вывод традиции: тот, кто заявляет себя творцом, заявляет лишнее. Дэвы при этом существуют и многочисленны — но они сами в круге перерождений и ничего не создают.</dd></div>
+        </dl>
+        <div class="cfoot"><div class="warnline">Джайнизм — честная контрточка свода: он показывает, что развитая метафизика освобождения может обойтись вообще без акта творения. В таблице он стоит как предельный случай понижения младших, а не как вариант учения о Едином Творце.</div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="mehanizmy">
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Синтез · первое</div>
+      <h2>Шесть способов, которыми Один порождает младших</h2>
+      <p>Имён у Единого двенадцать, но способов, которыми из Него выводят состав, всего шесть — и они повторяются поверх географии и языков.</p>
+    </div>
+
+    <div class="mech">
+      <div>
+        <div class="mname">Разделение Себя</div>
+        <div class="mtext">Младшие сделаны не из постороннего вещества, а из Него: жертва приносится Им и Ему, и мир Ему единосущен.</div>
+        <div class="mwho">Пуруша</div>
+      </div>
+      <div>
+        <div class="mname">Собственные качества как лица</div>
+        <div class="mtext">Самый прозрачный вариант: сотрудники — это Его свойства, получившие имя и участок. Благая Мысль, Праведность, Власть.</div>
+        <div class="mwho">Амеша Спента · сфирот</div>
+      </div>
+      <div>
+        <div class="mname">Эманация-переполнение</div>
+        <div class="mtext">Ничего не решается и не тратится: Источник изливается по природе, не убывая, ступень за ступенью вниз.</div>
+        <div class="mwho">Единое · Плерома</div>
+      </div>
+      <div>
+        <div class="mname">Сжатие и уход</div>
+        <div class="mtext">Единственный отрицательный жест в своде: Бесконечное убирает Себя, освобождая место, чтобы иному было где быть.</div>
+        <div class="mwho">Цимцум Эйн Соф</div>
+      </div>
+      <div>
+        <div class="mname">Слово, звук, указ</div>
+        <div class="mtext">Состав держится на произнесении. Логос, «будь!», хукам, онкар — младшие как непрекращающееся звучание Одного.</div>
+        <div class="mwho">Христианство · Ислам · Сикхизм</div>
+      </div>
+      <div>
+        <div class="mname">Само-собой, без замысла</div>
+        <div class="mtext">Никто не отдавал распоряжений. Ступени разворачиваются как растёт трава: цзыжань, само-явление ками.</div>
+        <div class="mwho">Даосизм · Синто</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bestelesnost">
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Синтез · второе</div>
+      <h2>Первые сознания бестелесны — и это сказано везде</h2>
+      <p>Общий признак не только Единого, но и всего первого слоя под Ним: <strong>ни у кого из них нет тела</strong>. Плотность появляется только на дальних ступенях, ближе к веществу. Традиции говорят это разными словами, но говорят все.</p>
+    </div>
+
+    <div class="negs">
+      <div class="neg"><span class="nphrase">天之御中主神</span><span class="nmeaning">явились и «сокрыли свои тела» — стали невоспринимаемы</span><span class="nfrom">Кодзики · три ками творения</span></div>
+      <div class="neg"><span class="nphrase">Amǝša Spǝnta</span><span class="nmeaning">качества Ахура Мазды, ставшие лицами, — не существа из вещества</span><span class="nfrom">Зороастризм</span></div>
+      <div class="neg"><span class="nphrase">مَلَائِكَة</span><span class="nmeaning">малаика — «сотворённые из света», в отличие от джиннов из огня и людей из глины</span><span class="nfrom">Ислам</span></div>
+      <div class="neg"><span class="nphrase">οὐσίαι ἀσώματοι</span><span class="nmeaning">«бестелесные сущности» — девять чинов, принимающих и передающих свет</span><span class="nfrom">Дионисий, «О небесной иерархии»</span></div>
+      <div class="neg"><span class="nphrase">Αἰῶνες</span><span class="nmeaning">эоны Плеромы — умопостигаемые, вещество появляется лишь за её пределами</span><span class="nfrom">Гностицизм</span></div>
+      <div class="neg"><span class="nphrase">धर्मकाय</span><span class="nmeaning">дхармакая — «тело Закона», не имеющее ни формы, ни границ</span><span class="nfrom">Буддизм махаяны</span></div>
+      <div class="neg"><span class="nphrase">סְפִירוֹת</span><span class="nmeaning">сфирот — меры и сосуды света, не тела</span><span class="nfrom">Каббала</span></div>
+      <div class="neg"><span class="nphrase">सिद्ध</span><span class="nmeaning">сиддха — освобождённая душа, окончательно лишённая тела</span><span class="nfrom">Джайнизм</span></div>
+    </div>
+
+    <div class="prose" style="margin-top:36px; display:flex; flex-direction:column; gap:16px;">
+      <p>Отсюда следует то, ради чего этот свод и собирался. <strong>Тело — не признак высоты, а признак удалённости от Начала.</strong> Чем ближе сознание к Единому, тем меньше у него формы, имени и отдельности; чем дальше — тем плотнее, определённее и «личнее» оно выглядит. Поэтому пантеоны с яркими характерами, родословными и ссорами — это <em>дальний</em> слой, а не ближний, и спорить о том, чей пантеон правильнее, — значит сравнивать удалённых сотрудников, не поднимая головы к Начальству.</p>
+    </div>
+  </div>
+</section>
+
+<section id="otricanie">
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Синтез · третье</div>
+      <h2>Общий шов: к Нему идут вычитанием</h2>
+      <p>Самая устойчивая находка — не совпадение имён, а совпадение <strong>грамматики</strong>. Ни одна традиция не описывает Единого прибавлением свойств: свойства достаются младшим. Все двенадцать приходят к Нему отрицанием, и восемь из двенадцати назвали Его словом, означающим <em>отсутствие границы</em>.</p>
+    </div>
+
+    <div class="negs">
+      <div class="neg"><span class="nphrase">नेति नेति</span><span class="nmeaning">«не то, не то»</span><span class="nfrom">Брихадараньяка-упанишада</span></div>
+      <div class="neg"><span class="nphrase">אֵין סוֹף</span><span class="nmeaning">«без конца»; אַיִן — «ничто»</span><span class="nfrom">Каббала</span></div>
+      <div class="neg"><span class="nphrase">शून्यता</span><span class="nmeaning">«пустотность», от śūnya — пустой, ноль</span><span class="nfrom">Буддизм</span></div>
+      <div class="neg"><span class="nphrase">無極</span><span class="nmeaning">«беспредельное» — то, у чего нет конька и края</span><span class="nfrom">Даосизм</span></div>
+      <div class="neg"><span class="nphrase">Βυθός</span><span class="nmeaning">«бездна» — то, у чего нет дна</span><span class="nfrom">Гностицизм</span></div>
+      <div class="neg"><span class="nphrase">العَماء</span><span class="nmeaning">«непроглядность, слепое облако»</span><span class="nfrom">Суфизм</span></div>
+      <div class="neg"><span class="nphrase">ἐπέκεινα τῆς οὐσίας</span><span class="nmeaning">«по ту сторону сущности»</span><span class="nfrom">Неоплатонизм</span></div>
+      <div class="neg"><span class="nphrase">γνόφος</span><span class="nmeaning">«мрак» — вершина восхождения не светла</span><span class="nfrom">Дионисий Ареопагит</span></div>
+      <div class="neg"><span class="nphrase">道可道非常道</span><span class="nmeaning">«выразимое Дао не есть постоянное Дао»</span><span class="nfrom">Дао дэ цзин, 1</span></div>
+      <div class="neg"><span class="nphrase">لَيْسَ كَمِثْلِهِ شَيْءٌ</span><span class="nmeaning">«нет ничего подобного Ему»</span><span class="nfrom">Коран 42:11</span></div>
+      <div class="neg"><span class="nphrase">ਨਿਰਗੁਣ</span><span class="nmeaning">ниргун — «лишённый качеств»</span><span class="nfrom">Сикхизм</span></div>
+      <div class="neg"><span class="nphrase">Ἄλφα καὶ Ὠμέγα</span><span class="nmeaning">«Альфа и Омега» — не свойство, а охват: начало и конец разом</span><span class="nfrom">Откровение 1:8</span></div>
+    </div>
+
+    <div class="prose" style="margin-top:36px; display:flex; flex-direction:column; gap:16px;">
+      <p>Традиции расходятся почти во всём: сколько чинов, как их звать, спасает ли вера или знание, есть ли акт творения. Но <strong>в точке предельного восхождения все они переходят на один и тот же язык</strong> — язык вычитания. Там, где кончаются утверждения, между ведантой и Экхартом, между Плотином и Лао-цзы почти не остаётся видимой разницы.</p>
+      <p>И вторая закономерность: <strong>сбившийся младший почти нигде не назван злом</strong>. Иалдабаоф слеп, Брахма забывчив, Ди просто стоит не на первом месте. Диагноз везде один и тот же — <em>не помнит своего Источника</em>. Отсюда и метод: не борьба с младшим, а восстановление памяти о Первом.</p>
+    </div>
+  </div>
+</section>
+
+<section id="ogovorki">
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Честные границы</div>
+      <h2>Где свод натягивается</h2>
+      <p>Сведение традиций к общему знаменателю в пяти местах требует оговорки. Они названы прямо, чтобы на них не строили лишнего.</p>
+    </div>
+
+    <div class="caveats">
+      <div class="caveat">
+        <h4>Буддизм и джайнизм не признают акта творения</h4>
+        <p>Обе традиции отрицают творца не по умолчанию, а аргументированно. Шуньята — отсутствие самобытия у вещей, а не вещество, из которого всё сделано; сиддха — состояние освобождённой души. Они стоят в своде потому, что дают <em>лучшее в мире описание сбоя</em> — младшего, принявшего себя за Начало, — а не потому, что учат о Творце.</p>
+      </div>
+      <div class="caveat">
+        <h4>Ислам не допускает никакой надстройки</h4>
+        <p>Строгий таухид не знает ничего «выше Аллаха» и не признаёт ступеней между Ним и творением. Суфийское различение Сущности и Имён — внутритрадиционное и спорное. Ислам здесь ценен обратным: он держит границу «сотрудник не Начальник» жёстче всех, объявляя её нарушение единственным непрощаемым грехом.</p>
+      </div>
+      <div class="caveat">
+        <h4>Зурван известен только со слов противников</h4>
+        <p>Зурванитских текстов не сохранилось. Полнейшее изложение мифа принадлежит армянскому епископу Езнику Кохбаци (441–449). Основное течение зороастризма считает первым и несотворённым самого Ахура Мазду — поэтому в таблице стоит он, а зурванизм упомянут как ветвь.</p>
+      </div>
+      <div class="caveat">
+        <h4>Главный суфийский хадис не имеет иснада</h4>
+        <p>«Я был скрытым сокровищем и пожелал быть узнанным» — предание, на котором стоит вся метафизика творения-как-зеркала. Цепи передачи у него нет; ас-Суюти и Али аль-Кари относили его к выдуманным. Это не отменяет его значения для суфизма, но богословского веса Корана он не имеет.</p>
+      </div>
+      <div class="caveat">
+        <h4>Сама рамка — перенниализм, и он оспорим</h4>
+        <p>Идея одного Первоисточника, по-разному названного, — позиция «вечной философии» (Генон, Шуон, Хаксли). Академическое религиоведение относится к ней сдержанно: сходство формулировок не доказывает тождества опыта. Свод доказывает совпадение <em>грамматики</em> — того, как о Нём говорят; вывод о совпадении <em>предмета</em> — уже шаг веры, и его стоит делать осознанно, а не выдавать за вывод из таблицы.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head prose">
+      <div class="label">Первоисточники</div>
+      <h2>Тексты, на которые опирается свод</h2>
+    </div>
+    <div class="srclist">
+      <p><strong>Ригведа X.129</strong> — Насадия-сукта, «Гимн творения»; <strong>X.90</strong> — Пуруша-сукта.</p>
+      <p><strong>Брихадараньяка-упанишада</strong> 2.3.6, 4.4.22 — формула «нети нети». <strong>Мандукья-упанишада</strong> 7 — турия.</p>
+      <p><strong>Плотин</strong>, «Эннеады» V.1, VI.9. <strong>Платон</strong>, «Государство» 509b, «Тимей», «Парменид».</p>
+      <p><strong>Зоар</strong>; Хаим Виталь, <strong>«Эц Хаим»</strong> — учение Ицхака Лурии о цимцуме. <strong>Талмуд, Хагига 15а</strong> — Ахер и Метатрон. <strong>3-я книга Еноха</strong> — «Малый YHVH».</p>
+      <p><strong>Кодзики</strong>, свиток I (712 г.); <strong>Нихон сёки</strong> (720 г.) — иной порядок первых ками.</p>
+      <p><strong>Ясна 44</strong> и Гаты — об Ахура Мазде и Амеша Спента. <strong>Езник Кохбаци</strong>, «Опровержение сект», 441–449 гг. — единственный источник по зурванизму.</p>
+      <p><strong>Откровение 1:8</strong> — Альфа и Омега. <strong>Дионисий Ареопагит</strong>, «О небесной иерархии» и «О мистическом богословии»; <strong>Мейстер Экхарт</strong>, немецкие проповеди; <strong>Григорий Палама</strong>, «Триады».</p>
+      <p><strong>Коран</strong> 112 (аль-Ихлас), 42:11, 35:1 (об ангелах с крылами), 2:117. <strong>Джами ат-Тирмизи 3109</strong>. <strong>Ибн Араби</strong>, «аль-Футухат аль-Маккия».</p>
+      <p><strong>Гуру Грантх Сахиб</strong>: Мул Мантар (с. 1), Джапджи Сахиб, Маару Солахе (с. 1035–1036).</p>
+      <p><strong>Апокриф Иоанна</strong>, библиотека Наг-Хаммади, NHC II,1. <strong>Ириней Лионский</strong>, «Против ересей» I.1 — о валентинианской Плероме.</p>
+      <p><strong>Удана 8.3</strong> (Ниббана-сутта). <strong>Дигха-никая 1</strong> (Брахмаджала-сутта) и <strong>Мадджхима-никая 49</strong> — о заблуждении Брахмы.</p>
+      <p><strong>Дао дэ цзин</strong> 1, 4 (象帝之先), 25, 42. <strong>Чжуан-цзы</strong> — «сидение в забвении», «пост сердца».</p>
+      <p><strong>Умасвати</strong>, «Таттвартха-сутра»; <strong>Джинасена</strong>, «Махапурана» 4.16–31 — разбор притязания бога-творца.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Свод составлен 16 августа 2026 года. Цитаты, вызывавшие сомнение, проверены по первоисточникам и справочным изданиям; там, где статус текста спорен, это указано прямо в карточке.
+  </div>
+</footer>
+
+</body>
+</html>
