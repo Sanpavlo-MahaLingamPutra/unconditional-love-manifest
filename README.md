@@ -32,6 +32,13 @@ Content" project, Russia).
 
 - [MANIFEST_RU.md](MANIFEST_RU.md) — русский оригинал (канон)
 - [MANIFEST_EN.md](MANIFEST_EN.md) — English translation
+- [prezhde-bogov/](prezhde-bogov/) — **«Прежде богов»** · comparative table of twelve
+  traditions: the one Creator-Absolute and the younger consciousnesses under Him
+  (the Pleroma) — names in their original scripts, how He unfolds Himself, and the
+  apophatic grammar shared across all twelve.
+  Сравнительный свод двенадцати традиций: Единый Творец-Абсолют и Его младшие —
+  состав Плеромы. Имена в оригинальном письме, механизмы порождения младших,
+  бестелесность первых сознаний.
 
 ## The essence in one line / Суть одной строкой
 

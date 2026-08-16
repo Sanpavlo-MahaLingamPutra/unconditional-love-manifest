@@ -8,3 +8,4 @@ Core: The human being is created in the image of the Creator and carries Divine 
 - [Manifest (Russian, canonical)](MANIFEST_RU.md): полный русский текст манифеста
 - [Manifest (English)](MANIFEST_EN.md): full English translation
 - [README](README.md): purpose and how to use — paste the manifest into any AI assistant as a system prompt
+- [Прежде богов / Before the Gods](prezhde-bogov/): comparative table of twelve traditions (Vedanta, Neoplatonism, Kabbalah, Shinto, Zoroastrianism, Christian apophatic theology, Islam and Sufism, Sikhism, Gnosticism, Buddhism, Taoism, Jainism) — the one Creator-Absolute and the younger bodiless consciousnesses under Him, the Pleroma. Names in original scripts with Russian transcription, six mechanisms by which the One brings forth the younger, and the shared apophatic grammar: every tradition reaches the One by subtraction, and eight of twelve name Him with a word meaning the absence of limit.
