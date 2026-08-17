@@ -32,6 +32,20 @@ Content" project, Russia).
 
 - [MANIFEST_RU.md](MANIFEST_RU.md) — русский оригинал (канон)
 - [MANIFEST_EN.md](MANIFEST_EN.md) — English translation
+### Translations / Переводы (12 languages)
+- [العربية](MANIFEST_AR.md)
+- [Deutsch](MANIFEST_DE.md)
+- [English](MANIFEST_EN.md)
+- [Español](MANIFEST_ES.md)
+- [Français](MANIFEST_FR.md)
+- [हिन्दी](MANIFEST_HI.md)
+- [Bahasa Indonesia](MANIFEST_ID.md)
+- [日本語](MANIFEST_JA.md)
+- [한국어](MANIFEST_KO.md)
+- [Português](MANIFEST_PT.md)
+- [Русский](MANIFEST_RU.md)
+- [简体中文](MANIFEST_ZH.md)
+
 - [prezhde-bogov/](prezhde-bogov/) — **«Прежде богов»** · comparative table of twelve
   traditions: the one Creator-Absolute and the younger consciousnesses under Him
   (the Pleroma) — names in their original scripts, how He unfolds Himself, and the
